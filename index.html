@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My History</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        body{ background:#fff; color:#333; }
+        .navbar-brand{ font-weight:600; color:#c05c73 !important; }
+        .nav-link{ color:#333 !important; }
+        .jumbotron{ background:#fbe9ec; padding:3rem 1rem; text-align:center; border-radius:0; }
+        .card-img-top{ aspect-ratio:1/1; object-fit:cover; }
+        .btn-primary{ background:#c05c73; border-color:#c05c73; }
+        .btn-primary:hover{ background:#a54862; border-color:#a54862; }
+        .pagination .page-link{ color:#c05c73; }
+        .pagination .active .page-link{ background:#c05c73; border-color:#c05c73; color:#fff; }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container">
+        <a class="navbar-brand" href="#">My History</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="#"><i class="bi bi-house-fill me-1"></i>หน้าแรก</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">คลีนเซอร์</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">เซรั่ม</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">มอยส์เจอไรเซอร์</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Jumbotron -->
+<div class="jumbotron">
+    <h1>Welcome!</h1>
+    <p class="mb-3">Bootstrap Homepage</p>
+    <img src="/img/14.1.png" class="rounded-circle" style="width:250px; height:250px; object-fit:cover;">
+</div>
+
+<!-- Cat Slideshow -->
+<div class="container my-4 text-center">
+    <div id="catCarousel" class="carousel slide w-75 mx-auto" data-bs-ride="carousel">
+        <!-- Indicators (ปุ่มวงกลมด้านล่างเล็กๆ ที่บอกว่าสไลด์ไหนกำลังแสดงอยู่) -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#catCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+            <button type="button" data-bs-target="#catCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#catCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <!-- Slides (เฉพาะรูปภาพและเนื้อหาแต่ละหน้า) -->
+        <div class="carousel-inner rounded shadow">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img src="/img/v15.webp" class="d-block w-100 rounded" alt="ช็อปเลย">
+                <!-- Caption (ข้อความบนภาพ) -->
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5>ช็อปเลย</h5>
+                    <p>จำนวนจำกัด เงื่อนไขเป็นไปตามโปร</p>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="/img/v16.webp" class="d-block w-100 rounded" alt="ช็อปเลย">
+                <!-- Caption -->
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5>ช็อปเลย</h5>
+                    <p>จำนวนจำกัด เงื่อนไขเป็นไปตามโปร</p>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img src="/img/v17.webp" class="d-block w-100 rounded" alt="ช็อปเลย">
+                <!-- Caption -->
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5>ช็อปเลย</h5>
+                    <p>จำนวนจำกัด เงื่อนไขเป็นไปตามโปร</p>
+                </div>
+            </div>
+        </div>
+        <!-- Controls (ปุ่มเลื่อนซ้าย/ขวา) -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#catCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">ก่อนหน้า</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#catCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">ถัดไป</span>
+        </button>
+    </div>
+</div>
+
+<!-- Gallery -->
+<div class="container my-5">
+    <h4 class="mb-4">สกินแคร์ที่ใช้อยู่</h4>
+
+    <div class="row row-cols-1 row-cols-md-4 g-4">
+        <div class="col">
+            <div class="card h-100">
+                <img src="/img/13.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Eucerin Pro ACNE SOLUTION 3X Treatment Gel to Foam Cleanser</h5>
+                    <p class="card-text">เจลล้างหน้าสำหรับผิวมัน เป็นสิวง่าย และมีรอยสิว</p>
+                    <a href="https://www.eveandboy.com/product/eucerin-pro-acne-solution-gentle-cleansing-foam-8850029030951" class="btn btn-primary">ดูรายละเอียด</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="/img/12.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">La Roche Posay Effaclar Duo</h5>
+                    <p class="card-text">มอยส์เจอไรเซอร์บำรุงผิว ช่วยลดปัญหาสิว</p>
+                    <a href="https://www.watsons.co.th/th/laroche-posay-effaclar-duo/p/BP_253765" class="btn btn-primary">ดูรายละเอียด</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="/img/11.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Gravich Retinol Concentrate Serum</h5>
+                    <p class="card-text">เซรั่มวิตามินเอทางเลือก เพื่อคนมีปัญหาผิว</p>
+                    <a href="https://www.konvy.com/gravich/gravich-retinol-complex-concentrate-serum-30ml-87752.html" class="btn btn-primary">ดูรายละเอียด</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="/img/10.1.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Dr.PONG 28D Whitening Drone Serum</h5>
+                    <p class="card-text">เซรั่มลดรอยดำ แดง เพิ่มความกระจ่างใส แก้ปัญหาความหมองคล้ำ</p>
+                    <a href="https://www.konvy.com/dr.pong-(skincare)/dr.pong-28d-whitening-drone-serum-16ml-109288.html" class="btn btn-primary">ดูรายละเอียด</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-4 g-4 mt-2">
+        <div class="col">
+            <div class="card h-100">
+                <img src="/img/9.1.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Clear Nose Acne Care Solution Serum</h5>
+                    <p class="card-text">ลดเลือนรอยดำ รอยแดงจากสิว ช่วยลดการเกิดสิว ทำให้สิวยุบตัวลงได้ไวขึ้น</p>
+                    <a href="https://www.konvy.com/clear-nose/clear-nose-acne-care-solution-facial-serum-100ml-82872.html" class="btn btn-primary">ดูรายละเอียด</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="/img/8.1.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">MizuMi Cica Soothing Moisture Gel</h5>
+                    <p class="card-text">มอยส์เจอไรเซอร์ช่วยปลอบประโลมผิว ลดการระคายเคือง และเติมความชุ่มชื้น</p>
+                    <a href="https://www.eveandboy.com/product/mizumi-cica-shooting-moisture-gel-8859214800164" class="btn btn-primary">ดูรายละเอียด</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pagination -->
+    <nav class="mt-4">
+        <ul class="pagination justify-content-center">
+            <li class="page-item"><a class="page-link" href="#">&laquo;</a></li>
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">&raquo;</a></li>
+        </ul>
+    </nav>
+</div>
+
+<!-- Footer -->
+<footer class="text-center py-3" style="background:#1e2124; color:#adb5bd;">
+    <small>By Nawara Saengpao 674281063 67/48</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+</body>
+</html>
